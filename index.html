@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkyWings Airline Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>SkyWings Airlines</h1>
+        <p>Your dream journey starts here ✈️</p>
+    </header>
+
+    <div class="booking-form">
+        <h2>Book Your Flight</h2>
+
+        <label for="name">Passenger Name:</label>
+        <input type="text" id="name" placeholder="Enter full name">
+
+        <label for="from">From:</label>
+        <select id="from">
+            <option value="">Select Departure City</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Bangalore</option>
+            <option>Kolkata</option>
+            <option>Chennai</option>
+        </select>
+
+        <label for="to">To:</label>
+        <select id="to">
+            <option value="">Select Destination City</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Bangalore</option>
+            <option>Kolkata</option>
+            <option>Chennai</option>
+        </select>
+
+        <label for="class">Class:</label>
+        <select id="class">
+            <option>Economy</option>
+            <option>Business</option>
+        </select>
+
+        <label for="date">Travel Date:</label>
+        <input type="date" id="date">
+
+        <label for="seats">Seats:</label>
+        <input type="number" id="seats" min="1" max="5" value="1">
+
+        <button onclick="bookTicket()">Book Flight</button>
+    </div>
+
+    <div id="ticket-summary" class="ticket-summary"></div>
+
+    <footer>
+        <p>© 2025 SkyWings Airlines. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
